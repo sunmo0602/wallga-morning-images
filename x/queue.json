@@ -1,5 +1,6 @@
 {
  "order": [
+  "📮 12/19 10:05 · 월가모닝 주간 리포트 12월 3주차 — ",
   "🎬 12/19 08:36 · 삼성전자 1,000만원, 몇 년에 샀으면",
   "🧪 12/19 08:34 · 4/39 틀A · 1월 미국 금리 인상 확률이 ",
   "🎬 12/18 21:45 · 아이온큐 1,000만원, 몇 년에 샀으면",
@@ -13,6 +14,17 @@
   "🎬 12/17 23:23 · 줌 최고점에 1억 넣었다면, 지금 얼마?"
  ],
  "items": {
+  "📮 12/19 10:05 · 월가모닝 주간 리포트 12월 3주차 — ": {
+   "id": "20261219-1000-report",
+   "at": "2026-12-19T10:05+09:00",
+   "text": "📊 월가모닝 주간 리포트 | 12월 3주차 미국 증시\n\n① 초반 이틀 밀렸다가 사흘 반등! 나스닥 +5.51%, S&P 500 +3.33%\n② 기술 업종 +7.82%로 독주, 소재·헬스케어는 뒷걸음\n③ 앤트로픽 나스닥100 입성 · 노보 새 비만약 승인 · 스타십 16차 발사 대기\n\n#미국주식 #서학개미",
+   "media": [
+    "https://raw.githubusercontent.com/sunmo0602/wallga-morning-images/main/carousels/20261219-1000-report/01.jpg",
+    "https://raw.githubusercontent.com/sunmo0602/wallga-morning-images/main/carousels/20261219-1000-report/02.jpg",
+    "https://raw.githubusercontent.com/sunmo0602/wallga-morning-images/main/carousels/20261219-1000-report/03.jpg",
+    "https://raw.githubusercontent.com/sunmo0602/wallga-morning-images/main/carousels/20261219-1000-report/04.jpg"
+   ]
+  },
   "🎬 12/19 08:36 · 삼성전자 1,000만원, 몇 년에 샀으면": {
    "id": "sv_subway_005930.KS_20261219",
    "at": "2026-12-19T08:36+09:00",
