@@ -1,5 +1,6 @@
 {
  "order": [
+  "🎬 12/21 07:15 · 50살부터 매달 50만원, 65살 은퇴 ",
   "🧪 12/20 20:00 · 9/39 틀D · Intel (INTC) over 1 year: +62.1%.",
   "📮 12/20 15:33 · 비트코인 -63% 양자컴퓨터 공포까지",
   "🧪 12/20 12:10 · 8/39 틀B · Both move money for a living. Look",
@@ -18,11 +19,17 @@
   "📮 12/18 11:03 · 올해 -46% 나이키 중국서 -29% 추",
   "📮 12/18 08:52 · 로빈후드 +12.12% 경쟁사 앱 먹통 ",
   "🎞️ 12/18 08:13 · 간밤 뉴스 하나 15초 2026-12-1",
-  "🧪 12/18 07:55 · 1/39 틀A · 나이키 분기 매출이 110.2",
-  "🎬 12/18 07:14 · TQQQ 10년 전 1억, -82% 버텼",
-  "🎬 12/17 23:23 · 줌 최고점에 1억 넣었다면, 지금 얼마?"
+  "🧪 12/18 07:55 · 1/39 틀A · 나이키 분기 매출이 110.2"
  ],
  "items": {
+  "🎬 12/21 07:15 · 50살부터 매달 50만원, 65살 은퇴 ": {
+   "id": "sv_subway_069500.KS_20261221_en",
+   "at": "2026-12-21T07:15+09:00",
+   "text": "$500 a month into the KOSPI 200, from age 50 to 65.\n\nPaid in: $90,500\nEnded with: $240,550\n\nThe worst year was -27%. That is the part you have to sit through.\n\n(Real prices Dec 2011 to Dec 2026, dividends reinvested, before tax. Ages are an example)",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_subway_069500.KS_20261221_en_0.mp4"
+   ]
+  },
   "🧪 12/20 20:00 · 9/39 틀D · Intel (INTC) over 1 year: +62.1%.": {
    "id": "xt09",
    "at": "2026-12-20T20:00+09:00",
@@ -188,22 +195,6 @@
    "text": "나이키 분기 매출이 110.2억 달러로 1년 전보다 11% 줄었습니다.\n\n시장 예상 111억 달러에도 못 미쳤습니다.\n\n그런데 중국 매출은 29%나 줄었습니다.\n\n전체 감소보다 중국에서 훨씬 크게 줄었다는 뜻입니다.\n\n(12/17 미국장 기준)",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt01_0.jpg"
-   ]
-  },
-  "🎬 12/18 07:14 · TQQQ 10년 전 1억, -82% 버텼": {
-   "id": "sv_neo_TQQQ_20261218",
-   "at": "2026-12-18T07:14+09:00",
-   "text": "TQQQ 10년 전 1억이 18.66억(+1,766%)이 됐습니다.\n\n$2.76에 사서 지금 $51.51. 대신 중간에 −82%까지 떨어졌습니다.\n\n나스닥100 하루 움직임의 3배를 따라가는 상품, 수익이 큰 만큼 낙폭도 컸습니다.\n\n(2016.12.19 매수 시뮬레이션 · 배당·환율 제외)\n#TQQQ",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_neo_TQQQ_20261218_0.mp4"
-   ]
-  },
-  "🎬 12/17 23:23 · 줌 최고점에 1억 넣었다면, 지금 얼마?": {
-   "id": "sv_neo_ZM_20261217",
-   "at": "2026-12-17T23:23+09:00",
-   "text": "줌 최고점에 1억 넣었다면, 지금 1,573만원입니다.\n\n2020.10.19 ZM $568.34에 샀고 지금은 $89.38. -84%입니다.\n\n코로나 수혜 화상회의 종목도 버티는 게 항상 답은 아니었습니다.\n\n(2020.10.19 매수 가정 · 배당·환율 제외)\n\n#ZM",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_neo_ZM_20261217_0.mp4"
    ]
   }
  }
