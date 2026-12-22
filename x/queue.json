@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/22 21:30 · 14/39 · $10,000 in each of the Magnificent",
   "🧪 12/22 07:55 · 13/39 · The 10-year Treasury yield climbed",
   "🎬 12/22 07:15 · $10,000 in Bitcoin․ The year you b",
   "🧪 12/21 23:00 · 12/39 · Miss a few good days and 20 years ",
@@ -9,11 +10,17 @@
   "🧪 12/20 20:00 · 9/39 · Intel (INTC) over 1 year: +62․1%․",
   "🧪 12/20 12:10 · 8/39 · Both move money for a living․ Look",
   "🧪 12/20 07:55 · 7/39 · The 3x chip ETF did worse than the",
-  "🎬 12/20 07:15 · $10,000 in SK hynix․ The year you ",
-  "🧪 12/19 20:00 · 6/39 · $500 a month at 7% a year:",
-  "🧪 12/19 12:10 · 5/39 · You put $10,000 into Nike (NKE) on"
+  "🎬 12/20 07:15 · $10,000 in SK hynix․ The year you "
  ],
  "items": {
+  "🧪 12/22 21:30 · 14/39 · $10,000 in each of the Magnificent": {
+   "id": "xt14",
+   "at": "2026-12-22T21:30+09:00",
+   "text": "$10,000 in each of the Magnificent 7, five years ago.\n\nWatch the race against the S&P 500.\n\n5 of the 7 beat it.\n\nTesla finished last, at $12,516.\n\n(Dec 21 close, price only)",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt14_0.mp4"
+   ]
+  },
   "🧪 12/22 07:55 · 13/39 · The 10-year Treasury yield climbed": {
    "id": "xt13",
    "at": "2026-12-22T07:55+09:00",
@@ -92,22 +99,6 @@
    "text": "$10,000 in SK hynix. The year you bought changed everything.\n\n2016: $412,124\n2021: $84,703\n2026: $19,934\n\nEvery starting year is up today.\n\n(Bought first trading day of the year, dividends reinvested, before tax. As of Dec 18, 2026)",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_subway_000660.KS_20261220_en_0.mp4"
-   ]
-  },
-  "🧪 12/19 20:00 · 6/39 · $500 a month at 7% a year:": {
-   "id": "xt06",
-   "at": "2026-12-19T20:00+09:00",
-   "text": "$500 a month at 7% a year:\n\n10 years: $86,542\n20 years: $260,463\n30 years: $609,985\n\nThe last 10 years add more than the first 20 combined.\n\n(Math example, not a forecast. Before tax)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt06_0.jpg"
-   ]
-  },
-  "🧪 12/19 12:10 · 5/39 · You put $10,000 into Nike (NKE) on": {
-   "id": "xt05",
-   "at": "2026-12-19T12:10+09:00",
-   "text": "You put $10,000 into Nike (NKE) on Dec 20, 2021.\n\nToday it is $2,023. That is -79.8%.\n\nA brand everyone knows can still be a very different stock.\n\n(Dec 18 close, price only, excludes dividends)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt05_0.jpg"
    ]
   }
  }
