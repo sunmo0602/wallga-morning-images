@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/23 07:55 · 16/39 · The 10-year Treasury yield held ab",
   "🎬 12/23 07:15 · $10,000 in Netflix․ The year you b",
   "🧪 12/22 23:00 · 15/39 · How often did holding the S&P 500 ",
   "🧪 12/22 21:30 · 14/39 · $10,000 in each of the Magnificent",
@@ -10,10 +11,17 @@
   "🧪 12/21 07:55 · 10/39 · Down on a stock? Here is what it t",
   "🎬 12/21 07:15 · $500 a month into the KOSPI 200, f",
   "🧪 12/20 20:00 · 9/39 · Intel (INTC) over 1 year: +62․1%․",
-  "🧪 12/20 12:10 · 8/39 · Both move money for a living․ Look",
-  "🧪 12/20 07:55 · 7/39 · The 3x chip ETF did worse than the"
+  "🧪 12/20 12:10 · 8/39 · Both move money for a living․ Look"
  ],
  "items": {
+  "🧪 12/23 07:55 · 16/39 · The 10-year Treasury yield held ab": {
+   "id": "xt16",
+   "at": "2026-12-23T07:55+09:00",
+   "text": "The 10-year Treasury yield held above 5%, at 5.02% on Dec. 21.\n\nThe surprise: markets see an 85% chance of a Fed rate hike in January.\n\nThat puts big weight on the Dec. 23 PCE inflation report, expected at 3.7% annually.\n\n(US market, Dec 22)",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt16_0.jpg"
+   ]
+  },
   "🎬 12/23 07:15 · $10,000 in Netflix․ The year you b": {
    "id": "sv_subway_NFLX_20261223_en",
    "at": "2026-12-23T07:15+09:00",
@@ -100,14 +108,6 @@
    "text": "Both move money for a living. Look at the last 5 years.\n\nVisa (V): +105.1%\nPayPal (PYPL): -69.7%\n\nSame growing industry, very different outcomes.\n\n(Dec 18 close, 5 years, excludes dividends)",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt08_0.jpg"
-   ]
-  },
-  "🧪 12/20 07:55 · 7/39 · The 3x chip ETF did worse than the": {
-   "id": "xt07",
-   "at": "2026-12-20T07:55+09:00",
-   "text": "The 3x chip ETF did worse than the plain one over the past year.\n\nUS chip ETF (SOXX): +52.8%\n3x chip ETF (SOXL): +17.3%\n\nA 3x fund triples each day's move, not the full year's return.\n\n(Dec 18 close, 1 year, excludes dividends)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt07_0.jpg"
    ]
   }
  }
