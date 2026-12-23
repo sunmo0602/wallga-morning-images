@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/23 21:30 · 17/39 · Famous names that hurt in 2026․ $1",
   "🧪 12/23 07:55 · 16/39 · The 10-year Treasury yield held ab",
   "🎬 12/23 07:15 · $10,000 in Netflix․ The year you b",
   "🧪 12/22 23:00 · 15/39 · How often did holding the S&P 500 ",
@@ -9,11 +10,17 @@
   "🧪 12/21 23:00 · 12/39 · Miss a few good days and 20 years ",
   "🧪 12/21 21:30 · 11/39 · Some of 2026's biggest winners․ $1",
   "🧪 12/21 07:55 · 10/39 · Down on a stock? Here is what it t",
-  "🎬 12/21 07:15 · $500 a month into the KOSPI 200, f",
-  "🧪 12/20 20:00 · 9/39 · Intel (INTC) over 1 year: +62․1%․",
-  "🧪 12/20 12:10 · 8/39 · Both move money for a living․ Look"
+  "🎬 12/21 07:15 · $500 a month into the KOSPI 200, f"
  ],
  "items": {
+  "🧪 12/23 21:30 · 17/39 · Famous names that hurt in 2026․ $1": {
+   "id": "xt17",
+   "at": "2026-12-23T21:30+09:00",
+   "text": "Famous names that hurt in 2026. $10,000 on Jan 1 became:\n\n🥇 RDDT: $4,969\n🥈 BSX: $4,809\n🥉 LULU: $4,413\n4. COIN: $4,293\n5. INTU: $4,197\n6. FICO: $3,707\n\n(price only, Dec 22 close)",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt17_0.jpg"
+   ]
+  },
   "🧪 12/23 07:55 · 16/39 · The 10-year Treasury yield held ab": {
    "id": "xt16",
    "at": "2026-12-23T07:55+09:00",
@@ -92,22 +99,6 @@
    "text": "$500 a month into the KOSPI 200, from age 50 to 65.\n\nPaid in: $90,500\nEnded with: $240,550\n\nThe worst year was -27%. That is the part you have to sit through.\n\n(Real prices Dec 2011 to Dec 2026, dividends reinvested, before tax. Ages are an example)",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_subway_069500.KS_20261221_en_0.mp4"
-   ]
-  },
-  "🧪 12/20 20:00 · 9/39 · Intel (INTC) over 1 year: +62․1%․": {
-   "id": "xt09",
-   "at": "2026-12-20T20:00+09:00",
-   "text": "Intel (INTC) over 1 year: +62.1%.\n\nFrom its high of the past year: -58.3%.\n\nBought a year ago or bought at the top: two completely different accounts.\n\n(Dec 18 close, price only)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt09_0.jpg"
-   ]
-  },
-  "🧪 12/20 12:10 · 8/39 · Both move money for a living․ Look": {
-   "id": "xt08",
-   "at": "2026-12-20T12:10+09:00",
-   "text": "Both move money for a living. Look at the last 5 years.\n\nVisa (V): +105.1%\nPayPal (PYPL): -69.7%\n\nSame growing industry, very different outcomes.\n\n(Dec 18 close, 5 years, excludes dividends)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt08_0.jpg"
    ]
   }
  }
