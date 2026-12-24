@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/24 21:30 · 24/123 · Two giant US retailers․ Two very d",
   "🧪 12/24 19:01 · 23/123 · 50 well-known stocks in 2026․",
   "🧪 12/24 14:00 · 22/123 · How Apple makes money, in one pict",
   "🎄 12/24 13:19 · Christmas tree chart",
@@ -15,10 +16,17 @@
   "🧪 12/22 21:30 · 14/39 · $10,000 in each of the Magnificent",
   "🧪 12/22 07:55 · 13/39 · The 10-year Treasury yield climbed",
   "🎬 12/22 07:15 · $10,000 in Bitcoin․ The year you b",
-  "🧪 12/21 23:00 · 12/39 · Miss a few good days and 20 years ",
-  "🧪 12/21 21:30 · 11/39 · Some of 2026's biggest winners․ $1"
+  "🧪 12/21 23:00 · 12/39 · Miss a few good days and 20 years "
  ],
  "items": {
+  "🧪 12/24 21:30 · 24/123 · Two giant US retailers․ Two very d": {
+   "id": "xt24",
+   "at": "2026-12-24T21:30+09:00",
+   "text": "Two giant US retailers. Two very different 5 years.\n\nCostco (COST): ▲90.2%\nTarget (TGT): ▼27.4%\n\nBeing in the same industry did not mean rising together.\n\nsame shoppers same aisles and still miles apart somehow\n\n(Dec 23 close, 5 years, excludes dividends)",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt24_0.jpg"
+   ]
+  },
   "🧪 12/24 19:01 · 23/123 · 50 well-known stocks in 2026․": {
    "id": "xt23",
    "at": "2026-12-24T19:01+09:00",
@@ -145,14 +153,6 @@
    "text": "Miss a few good days and 20 years look very different.\n$10,000 in the S&P 500:\n\nStayed in: $73,692\nMissed 10 best: $31,976\nMissed 20 best: $19,193\nMissed 30 best: $12,683\n\nJust a few days. Save this.",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt12_0.jpg"
-   ]
-  },
-  "🧪 12/21 21:30 · 11/39 · Some of 2026's biggest winners․ $1": {
-   "id": "xt11",
-   "at": "2026-12-21T21:30+09:00",
-   "text": "Some of 2026's biggest winners. $10,000 on Jan 1 became:\n\n🥇 MRNA: $81,641\n🥈 SNDK: $31,113\n🥉 MU: $28,253\n4. DELL: $28,142\n5. PANW: $26,463\n6. BE: $24,499\n\n(price only, Dec 18 close)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt11_0.jpg"
    ]
   }
  }
