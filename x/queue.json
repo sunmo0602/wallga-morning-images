@@ -1,5 +1,6 @@
 {
  "order": [
+  "🎬 12/25 07:15 · $10,000 in Hyundai Motor․ The year",
   "🧪 12/24 23:30 · 25/123 · The S&P 500 (SPY) returns by year:",
   "🧪 12/24 21:30 · 24/123 · Two giant US retailers․ Two very d",
   "🧪 12/24 19:01 · 23/123 · 50 well-known stocks in 2026․",
@@ -15,10 +16,17 @@
   "🎬 12/23 07:15 · $10,000 in Netflix․ The year you b",
   "🧪 12/22 23:00 · 15/39 · How often did holding the S&P 500 ",
   "🧪 12/22 21:30 · 14/39 · $10,000 in each of the Magnificent",
-  "🧪 12/22 07:55 · 13/39 · The 10-year Treasury yield climbed",
-  "🎬 12/22 07:15 · $10,000 in Bitcoin․ The year you b"
+  "🧪 12/22 07:55 · 13/39 · The 10-year Treasury yield climbed"
  ],
  "items": {
+  "🎬 12/25 07:15 · $10,000 in Hyundai Motor․ The year": {
+   "id": "sv_subway_005380.KS_20261225_en",
+   "at": "2026-12-25T07:15+09:00",
+   "text": "$10,000 in Hyundai Motor. The year you bought changed everything.\n\n2019: $31,569\n2021: $16,102\n2026: $12,132\n\nEvery starting year is up today.\n\n(Bought first trading day of the year, dividends reinvested, before tax. As of Dec 24, 2026)",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_subway_005380.KS_20261225_en_0.mp4"
+   ]
+  },
   "🧪 12/24 23:30 · 25/123 · The S&P 500 (SPY) returns by year:": {
    "id": "xt25",
    "at": "2026-12-24T23:30+09:00",
@@ -145,14 +153,6 @@
    "text": "The 10-year Treasury yield climbed back above 5% on Monday, to 5.018%.\n\nOdds of a January rate hike sit at 85%, yet SPY still rose 0.6%.\n\nWith inflation data due this week, rates are the story to watch.\n\n(US market, Dec 21)",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt13_0.jpg"
-   ]
-  },
-  "🎬 12/22 07:15 · $10,000 in Bitcoin․ The year you b": {
-   "id": "sv_subway_BTC-USD_20261222_en",
-   "at": "2026-12-22T07:15+09:00",
-   "text": "$10,000 in Bitcoin. The year you bought changed everything.\n\n2016: $1.03M\n2021: $15,294\n2025: $4,758\n2026: $5,063\n\n3 of 11 starting years are still down.\n\n(Bought first trading day of the year, dividends reinvested, before tax. As of Dec 21, 2026)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_subway_BTC-USD_20261222_en_0.mp4"
    ]
   }
  }
