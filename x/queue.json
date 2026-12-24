@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/25 07:55 · 26/130 · Apple is worth about $5 trillion, ",
   "🎬 12/25 07:15 · $10,000 in Hyundai Motor․ The year",
   "🧪 12/24 23:30 · 25/123 · The S&P 500 (SPY) returns by year:",
   "🧪 12/24 21:30 · 24/123 · Two giant US retailers․ Two very d",
@@ -15,10 +16,17 @@
   "🧪 12/23 07:55 · 16/39 · The 10-year Treasury yield held ab",
   "🎬 12/23 07:15 · $10,000 in Netflix․ The year you b",
   "🧪 12/22 23:00 · 15/39 · How often did holding the S&P 500 ",
-  "🧪 12/22 21:30 · 14/39 · $10,000 in each of the Magnificent",
-  "🧪 12/22 07:55 · 13/39 · The 10-year Treasury yield climbed"
+  "🧪 12/22 21:30 · 14/39 · $10,000 in each of the Magnificent"
  ],
  "items": {
+  "🧪 12/25 07:55 · 26/130 · Apple is worth about $5 trillion, ": {
+   "id": "xt26",
+   "at": "2026-12-25T07:55+09:00",
+   "text": "Apple is worth about $5 trillion, the most of any company again.\n\nIt passed Nvidia for the top spot, rising 0.95% Thursday and 5.15% over the week.\n\nThe market's biggest title has changed hands again.\n\napple and nvidia keep passing that crown around\n\n(US market, Dec 24)",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt26_0.jpg"
+   ]
+  },
   "🎬 12/25 07:15 · $10,000 in Hyundai Motor․ The year": {
    "id": "sv_subway_005380.KS_20261225_en",
    "at": "2026-12-25T07:15+09:00",
@@ -145,14 +153,6 @@
    "text": "$10,000 in each of the Magnificent 7, five years ago.\n\nWatch the race against the S&P 500.\n\n5 of the 7 beat it.\n\nTesla finished last, at $12,516.\n\n(Dec 21 close, price only)",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt14_0.mp4"
-   ]
-  },
-  "🧪 12/22 07:55 · 13/39 · The 10-year Treasury yield climbed": {
-   "id": "xt13",
-   "at": "2026-12-22T07:55+09:00",
-   "text": "The 10-year Treasury yield climbed back above 5% on Monday, to 5.018%.\n\nOdds of a January rate hike sit at 85%, yet SPY still rose 0.6%.\n\nWith inflation data due this week, rates are the story to watch.\n\n(US market, Dec 21)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt13_0.jpg"
    ]
   }
  }
