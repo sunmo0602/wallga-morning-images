@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/24 14:00 · 22/123 · How Apple makes money, in one pict",
   "🎄 12/24 13:19 · Christmas tree chart",
   "🧪 12/24 12:00 · 21/123 · Microsoft or Alphabet?",
   "🧪 12/24 10:00 · 20/123 · 25 big stocks, 4 time frames․",
@@ -17,6 +18,14 @@
   "🧪 12/21 21:30 · 11/39 · Some of 2026's biggest winners․ $1"
  ],
  "items": {
+  "🧪 12/24 14:00 · 22/123 · How Apple makes money, in one pict": {
+   "id": "xt22",
+   "at": "2026-12-24T14:00+09:00",
+   "text": "How Apple makes money, in one picture.\nNet profit was about 28 cents per sales dollar (FY2026).\n\nkeeping that much of every sale is kind of absurd honestly",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt22_0.jpg"
+   ]
+  },
   "🎄 12/24 13:19 · Christmas tree chart": {
    "id": "xtree24",
    "at": "2026-12-24T13:19+09:00",
