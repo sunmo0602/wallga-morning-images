@@ -1,5 +1,6 @@
 {
  "order": [
+  "🎄 12/24 13:19 · Christmas tree chart",
   "🧪 12/24 12:00 · 21/123 · Microsoft or Alphabet?",
   "🧪 12/24 10:00 · 20/123 · 25 big stocks, 4 time frames․",
   "🧪 12/24 07:55 · 19/123 · Core PCE inflation rose 3․4% over ",
@@ -16,6 +17,14 @@
   "🧪 12/21 21:30 · 11/39 · Some of 2026's biggest winners․ $1"
  ],
  "items": {
+  "🎄 12/24 13:19 · Christmas tree chart": {
+   "id": "xtree24",
+   "at": "2026-12-24T13:19+09:00",
+   "text": "Merry Christmas to everyone who bought the top 🎄\n\nTag yourself. Which candle did you buy?",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xtree24_0.jpg"
+   ]
+  },
   "🧪 12/24 12:00 · 21/123 · Microsoft or Alphabet?": {
    "id": "xt21",
    "at": "2026-12-24T12:00+09:00",
