@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/25 21:30 · 31/130 · Market's closed․ Your portfolio li",
   "🎬 12/25 19:19 · Table reel 1 · $10,000 ten years ago",
   "🧪 12/25 19:00 · 30/130 · Nike fell 82% from its high․",
   "🧪 12/25 14:00 · 29/130 · 17 ratios on one page, and what ea",
@@ -20,10 +21,17 @@
   "🧪 12/23 21:30 · 17/39 · Famous names that hurt in 2026․ $1",
   "🧪 12/23 07:55 · 16/39 · The 10-year Treasury yield held ab",
   "🎬 12/23 07:15 · $10,000 in Netflix․ The year you b",
-  "🧪 12/22 23:00 · 15/39 · How often did holding the S&P 500 ",
-  "🧪 12/22 21:30 · 14/39 · $10,000 in each of the Magnificent"
+  "🧪 12/22 23:00 · 15/39 · How often did holding the S&P 500 "
  ],
  "items": {
+  "🧪 12/25 21:30 · 31/130 · Market's closed․ Your portfolio li": {
+   "id": "xt31",
+   "at": "2026-12-25T21:30+09:00",
+   "text": "Market's closed. Your portfolio literally cannot drop today. Merry Christmas 🎄",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt31_0.jpg"
+   ]
+  },
   "🎬 12/25 19:19 · Table reel 1 · $10,000 ten years ago": {
    "id": "tablereel01",
    "at": "2026-12-25T19:19+09:00",
@@ -190,14 +198,6 @@
    "text": "How often did holding the S&P 500 make money?\nSince 1993:\n\nHeld 1 day: 54%\nHeld 1 month: 65%\nHeld 1 year: 82%\nHeld 5 years: 85%\nHeld 10 years: 92%\nHeld 15 years: 100%\n\nTime did the heavy lifting.",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt15_0.jpg"
-   ]
-  },
-  "🧪 12/22 21:30 · 14/39 · $10,000 in each of the Magnificent": {
-   "id": "xt14",
-   "at": "2026-12-22T21:30+09:00",
-   "text": "$10,000 in each of the Magnificent 7, five years ago.\n\nWatch the race against the S&P 500.\n\n5 of the 7 beat it.\n\nTesla finished last, at $12,516.\n\n(Dec 21 close, price only)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt14_0.mp4"
    ]
   }
  }
