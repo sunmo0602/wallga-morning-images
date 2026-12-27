@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/27 23:30 · 46/144 · $MU grew revenue 366% last quarter",
   "🧪 12/27 21:30 · 45/144 · $SPCX AT $1 QUADRILLION WOULD BE A",
   "🧪 12/27 19:00 · 44/144 · Intel fell 74% from its high․",
   "🧪 12/27 14:00 · 43/144 · The 3 financial statements on one ",
@@ -23,10 +24,15 @@
   "🧪 12/25 14:00 · 29/130 · 17 ratios on one page, and what ea",
   "🧪 12/25 12:00 · 28/130 · Apple ($AAPL) returns by year:",
   "🧪 12/25 10:00 · 27/130 · Year by year: index ETFs․",
-  "🧪 12/25 07:55 · 26/130 · Apple is worth about $5 trillion, ",
-  "🎬 12/25 07:15 · $10,000 in Hyundai Motor․ The year"
+  "🧪 12/25 07:55 · 26/130 · Apple is worth about $5 trillion, "
  ],
  "items": {
+  "🧪 12/27 23:30 · 46/144 · $MU grew revenue 366% last quarter": {
+   "id": "xt46",
+   "at": "2026-12-27T23:30+09:00",
+   "text": "$MU grew revenue 366% last quarter. The stock is down 12% since the report.\n\nRevenue: $63.6B. A year ago it was $13.6B.\nGross margin: 87%. A year ago it was 57%.\nNext quarter's guide: $68B, a bit above what Wall Street expected.\n\nSo why did it drop?\n\nMy read: it's the slope. Revenue grew 17% from the previous quarter. The guide says about 7% for the next one. Still growing, just not like that.\n\nAt $760 it's trading at about 4x earnings, if you take next quarter's guide and multiply by four. That looks cheap. But memory is a cycle, and stocks like this tend to look cheapest right when profits are near the top.\n\nThe other side: Micron says next year's HBM is already sold out, and it sees supply staying tight for at least two years. If that's right, the market got nervous too early.\n\nI don't know which one it is. What would change your mind, memory prices or the next guide?",
+   "media": []
+  },
   "🧪 12/27 21:30 · 45/144 · $SPCX AT $1 QUADRILLION WOULD BE A": {
    "id": "xt45",
    "at": "2026-12-27T21:30+09:00",
@@ -213,14 +219,6 @@
    "text": "Apple is worth about $5 trillion, the most of any company again.\n\nIt passed Nvidia for the top spot, rising 0.95% Thursday and 5.15% over the week.\n\nThe market's biggest title has changed hands again.\n\napple and nvidia keep passing that crown around\n\n(US market, Dec 24)",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt26_0.jpg"
-   ]
-  },
-  "🎬 12/25 07:15 · $10,000 in Hyundai Motor․ The year": {
-   "id": "sv_subway_005380.KS_20261225_en",
-   "at": "2026-12-25T07:15+09:00",
-   "text": "$10,000 in Hyundai Motor. The year you bought changed everything.\n\n2019: $31,569\n2021: $16,102\n2026: $12,132\n\nEvery starting year is up today.\n\n(Bought first trading day of the year, dividends reinvested, before tax. As of Dec 24, 2026)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_subway_005380.KS_20261225_en_0.mp4"
    ]
   }
  }
