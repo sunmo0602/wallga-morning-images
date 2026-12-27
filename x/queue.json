@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/27 12:00 · 42/144 · Tesla testers can now ask Grok to ",
   "🧪 12/27 10:02 · 41/144 · YOU GET ONE FOR ALL OF 2027․ $TSLA",
   "🧪 12/27 07:56 · 40/144 · Disney just closed at its highest ",
   "🎬 12/27 07:16 · $10,000 in Tesla․ The year you bou",
@@ -23,10 +24,15 @@
   "🧪 12/24 23:30 · 25/123 · The S&P 500 (SPY) returns by year:",
   "🧪 12/24 21:30 · 24/123 · Two giant US retailers․ Two very d",
   "🧪 12/24 19:01 · 23/123 · 50 well-known stocks in 2026․",
-  "🧪 12/24 14:00 · 22/123 · How Apple makes money, in one pict",
-  "🎄 12/24 13:19 · Christmas tree chart"
+  "🧪 12/24 14:00 · 22/123 · How Apple makes money, in one pict"
  ],
  "items": {
+  "🧪 12/27 12:00 · 42/144 · Tesla testers can now ask Grok to ": {
+   "id": "xt42",
+   "at": "2026-12-27T12:00+09:00",
+   "text": "Tesla testers can now ask Grok to start Full Self-Driving (Supervised).\n\nTwo AIs on board. You're still the lookout.",
+   "media": []
+  },
   "🧪 12/27 10:02 · 41/144 · YOU GET ONE FOR ALL OF 2027․ $TSLA": {
    "id": "xt41",
    "at": "2026-12-27T10:02+09:00",
@@ -215,14 +221,6 @@
    "text": "How Apple makes money, in one picture.\nNet profit was about 28 cents per sales dollar (FY2026).\n\nkeeping that much of every sale is kind of absurd honestly",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt22_0.jpg"
-   ]
-  },
-  "🎄 12/24 13:19 · Christmas tree chart": {
-   "id": "xtree24",
-   "at": "2026-12-24T13:19+09:00",
-   "text": "Merry Christmas to everyone who bought the top 🎄\n\nTag yourself. Which candle did you buy?",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xtree24_0.jpg"
    ]
   }
  }
