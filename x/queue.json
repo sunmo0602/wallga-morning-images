@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/27 19:00 · 44/144 · Intel fell 74% from its high․",
   "🧪 12/27 14:00 · 43/144 · The 3 financial statements on one ",
   "💀 12/27 12:01 · Four stocks vs ChatGPT",
   "🧪 12/27 12:00 · 42/144 · Tesla testers can now ask Grok to ",
@@ -23,10 +24,17 @@
   "🧪 12/25 10:00 · 27/130 · Year by year: index ETFs․",
   "🧪 12/25 07:55 · 26/130 · Apple is worth about $5 trillion, ",
   "🎬 12/25 07:15 · $10,000 in Hyundai Motor․ The year",
-  "🧪 12/24 23:30 · 25/123 · The S&P 500 (SPY) returns by year:",
-  "🧪 12/24 21:30 · 24/123 · Two giant US retailers․ Two very d"
+  "🧪 12/24 23:30 · 25/123 · The S&P 500 (SPY) returns by year:"
  ],
  "items": {
+  "🧪 12/27 19:00 · 44/144 · Intel fell 74% from its high․": {
+   "id": "xt44",
+   "at": "2026-12-27T19:00+09:00",
+   "text": "Intel fell 74% from its high.\nIt got back to its old high 75 months after setting it.\n\nthat's a brutal wait just to get back to even",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt44_0.jpg"
+   ]
+  },
   "🧪 12/27 14:00 · 43/144 · The 3 financial statements on one ": {
    "id": "xt43",
    "at": "2026-12-27T14:00+09:00",
@@ -213,14 +221,6 @@
    "text": "The S&P 500 (SPY) returns by year:\n\n2017: 🟢 +19.4%\n2018: 🔴 -6.3%\n2019: 🟢 +28.8%\n2020: 🟢 +16.2%\n2021: 🟢 +27.0%\n2022: 🔴 -19.5%\n2023: 🟢 +24.3%\n2024: 🟢 +23.3%\n2025: 🟢 +16.4%\n2026 so far: 🟢 +7.7%\n\nway more green than red when you line it up\n\n(price only, Dec 23 close)",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt25_0.jpg"
-   ]
-  },
-  "🧪 12/24 21:30 · 24/123 · Two giant US retailers․ Two very d": {
-   "id": "xt24",
-   "at": "2026-12-24T21:30+09:00",
-   "text": "Two giant US retailers. Two very different 5 years.\n\nCostco (COST): ▲90.2%\nTarget (TGT): ▼27.4%\n\nBeing in the same industry did not mean rising together.\n\nsame shoppers same aisles and still miles apart somehow\n\n(Dec 23 close, 5 years, excludes dividends)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt24_0.jpg"
    ]
   }
  }
