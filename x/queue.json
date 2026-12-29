@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/29 23:31 · 53/109 · Double digits, sure․ Still the sma",
   "🧪 12/29 21:32 · 52/109 · MICHAEL BURRY HAS BET AGAINST BOTH",
   "🎬 12/29 17:00 · Steve Ballmer on the first iPhone:",
   "🧪 12/29 12:00 · 51/109 · 18 popular ETFs on one page, and w",
@@ -17,11 +18,17 @@
   "🧪 12/27 12:00 · 42/144 · Tesla testers can now ask Grok to ",
   "🧪 12/27 10:02 · 41/144 · YOU GET ONE FOR ALL OF 2027․ $TSLA",
   "🧪 12/27 07:56 · 40/144 · Disney just closed at its highest ",
-  "🎬 12/27 07:16 · $10,000 in Tesla․ The year you bou",
-  "🧪 12/26 23:30 · 39/137 · 7 weeks ago $NVDA was the biggest ",
-  "🧪 12/26 21:33 · 38/137 · Bought at the 5-year high? Here is"
+  "🎬 12/27 07:16 · $10,000 in Tesla․ The year you bou"
  ],
  "items": {
+  "🧪 12/29 23:31 · 53/109 · Double digits, sure․ Still the sma": {
+   "id": "xt53",
+   "at": "2026-12-29T23:31+09:00",
+   "text": "Double digits, sure. Still the smallest up year for $QQQ in the last 10\n\n10.5%, after 20.2% last year and 53.8% in 2023\n\nIt did beat $SPY by 2.2 points, so it's not all bad\nhttps://x.com/StockMKTNewz/status/2137878929985896929",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt53_0.jpg"
+   ]
+  },
   "🧪 12/29 21:32 · 52/109 · MICHAEL BURRY HAS BET AGAINST BOTH": {
    "id": "xt52",
    "at": "2026-12-29T21:32+09:00",
@@ -158,20 +165,6 @@
    "text": "$10,000 in Tesla. The year you bought changed everything.\n\n2017: $272,031\n2021: $16,177\n2026: $8,983\n\n2 of 11 starting years are still down.\n\n(Bought first trading day of the year, dividends reinvested, before tax. As of Dec 24, 2026)",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_neo_SCHD_vs_JEPQ_20261227_en_0.mp4"
-   ]
-  },
-  "🧪 12/26 23:30 · 39/137 · 7 weeks ago $NVDA was the biggest ": {
-   "id": "xt39",
-   "at": "2026-12-26T23:30+09:00",
-   "text": "7 weeks ago $NVDA was the biggest company in the world.\n\nToday it's #4. Behind $AAPL, $GOOGL and $MSFT.\n\nI don't think AI is over. I think people just stopped paying any price for it.",
-   "media": []
-  },
-  "🧪 12/26 21:33 · 38/137 · Bought at the 5-year high? Here is": {
-   "id": "xt38",
-   "at": "2026-12-26T21:33+09:00",
-   "text": "Bought at the 5-year high? Here is what $10,000 is worth now.\n\n🥇 DIS: $8,631\n🥈 TSLA: $8,033\n🥉 TLT: $5,351\n4. INTC: $4,049\n5. PYPL: $2,933\n6. NKE: $1,972\n\ntlt sitting down there with the stocks is the odd part\n\n(bought at the highest close, price only, Dec 24 close)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt38_0.jpg"
    ]
   }
  }
