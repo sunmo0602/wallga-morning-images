@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/29 21:32 · 52/109 · MICHAEL BURRY HAS BET AGAINST BOTH",
   "🎬 12/29 17:00 · Steve Ballmer on the first iPhone:",
   "🧪 12/29 12:00 · 51/109 · 18 popular ETFs on one page, and w",
   "🧪 12/29 07:57 · 50/109 · Meanwhile $SPY never heard the the",
@@ -18,10 +19,17 @@
   "🧪 12/27 07:56 · 40/144 · Disney just closed at its highest ",
   "🎬 12/27 07:16 · $10,000 in Tesla․ The year you bou",
   "🧪 12/26 23:30 · 39/137 · 7 weeks ago $NVDA was the biggest ",
-  "🧪 12/26 21:33 · 38/137 · Bought at the 5-year high? Here is",
-  "🧪 12/26 19:00 · 37/137 · $10,000 in 7 big chip stocks, five"
+  "🧪 12/26 21:33 · 38/137 · Bought at the 5-year high? Here is"
  ],
  "items": {
+  "🧪 12/29 21:32 · 52/109 · MICHAEL BURRY HAS BET AGAINST BOTH": {
+   "id": "xt52",
+   "at": "2026-12-29T21:32+09:00",
+   "text": "MICHAEL BURRY HAS BET AGAINST BOTH. YOU HAVE TO PICK ONE: $NVDA OR $PLTR?\n\n$NVDA: $141.85 last close, down 23.9% this year\n$PLTR: $206.82, up 16.4% this year, and he says he's short it from near $208\n\nNo \"neither.\" That's just siding with Burry.",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt52_0.jpg"
+   ]
+  },
   "🎬 12/29 17:00 · Steve Ballmer on the first iPhone:": {
    "id": "cele_ballmer_iphone",
    "at": "2026-12-29T17:00+09:00",
@@ -164,14 +172,6 @@
    "text": "Bought at the 5-year high? Here is what $10,000 is worth now.\n\n🥇 DIS: $8,631\n🥈 TSLA: $8,033\n🥉 TLT: $5,351\n4. INTC: $4,049\n5. PYPL: $2,933\n6. NKE: $1,972\n\ntlt sitting down there with the stocks is the odd part\n\n(bought at the highest close, price only, Dec 24 close)",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt38_0.jpg"
-   ]
-  },
-  "🧪 12/26 19:00 · 37/137 · $10,000 in 7 big chip stocks, five": {
-   "id": "xt37",
-   "at": "2026-12-26T19:00+09:00",
-   "text": "$10,000 in 7 big chip stocks, five years ago.\n\nWatch the race against the S&P 500.\n\n5 of the 7 beat it.\n\nQualcomm finished last, at $9,022.\n\nqualcomm ending up under where it started still surprises me\n\n(Dec 24 close, price only)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt37_0.mp4"
    ]
   }
  }
