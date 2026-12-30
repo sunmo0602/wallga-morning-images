@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/30 12:01 · 55/113 · Year by year: big tech․",
   "🎬 12/30 09:07 · $10,000 in each, 10 years ago",
   "🎬 12/30 09:00 · $10,000 in NVIDIA․ The year you bo",
   "🧪 12/30 07:57 · 54/113 · This death cross showed up with $S",
@@ -16,12 +17,17 @@
   "🧪 12/27 23:30 · 46/144 · $MU grew revenue 366% last quarter",
   "🧪 12/27 21:30 · 45/144 · $SPCX AT $1 QUADRILLION WOULD BE A",
   "🧪 12/27 19:00 · 44/144 · Intel fell 74% from its high․",
-  "🧪 12/27 14:00 · 43/144 · The 3 financial statements on one ",
-  "💀 12/27 12:01 · Four stocks vs ChatGPT",
-  "🧪 12/27 12:00 · 42/144 · Tesla testers can now ask Grok to ",
-  "🧪 12/27 10:02 · 41/144 · YOU GET ONE FOR ALL OF 2027․ $TSLA"
+  "🧪 12/27 14:00 · 43/144 · The 3 financial statements on one "
  ],
  "items": {
+  "🧪 12/30 12:01 · 55/113 · Year by year: big tech․": {
+   "id": "xt55",
+   "at": "2026-12-30T12:01+09:00",
+   "text": "Year by year: big tech.\nThe biggest year on this page is TSLA in 2020, ▲743%.\n\ntesla had one of those years people still bring up",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt55_0.jpg"
+   ]
+  },
   "🎬 12/30 09:07 · $10,000 in each, 10 years ago": {
    "id": "sv_graph_voo_qqq_schd_20261230_en",
    "at": "2026-12-30T09:07+09:00",
@@ -150,28 +156,6 @@
    "text": "The 3 financial statements on one page.\n\ncash flow box is honestly the part that matters most",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt43_0.jpg"
-   ]
-  },
-  "💀 12/27 12:01 · Four stocks vs ChatGPT": {
-   "id": "xai4",
-   "at": "2026-12-27T12:01+09:00",
-   "text": "ChatGPT turned 4 last month. These four did not enjoy the party 💀",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xai4_0.jpg"
-   ]
-  },
-  "🧪 12/27 12:00 · 42/144 · Tesla testers can now ask Grok to ": {
-   "id": "xt42",
-   "at": "2026-12-27T12:00+09:00",
-   "text": "Tesla testers can now ask Grok to start Full Self-Driving (Supervised).\n\nTwo AIs on board. You're still the lookout.",
-   "media": []
-  },
-  "🧪 12/27 10:02 · 41/144 · YOU GET ONE FOR ALL OF 2027․ $TSLA": {
-   "id": "xt41",
-   "at": "2026-12-27T10:02+09:00",
-   "text": "YOU GET ONE FOR ALL OF 2027. $TSLA OR $SPCX?\n\n$TSLA: $393.52 last close, down 12.5% this year\n\n$SPCX: $155.15, still under its $160.95 first-day close back in June\n\nSelf-driving cars or Starship. No switching in March when you get bored.",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt41_0.jpg"
    ]
   }
  }
