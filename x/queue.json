@@ -1,5 +1,6 @@
 {
  "order": [
+  "🎬 12/30 17:00 · Bezos in July 1999, saying there w",
   "🧪 12/30 12:01 · 55/113 · Year by year: big tech․",
   "🎬 12/30 09:07 · $10,000 in each, 10 years ago",
   "🎬 12/30 09:00 · $10,000 in NVIDIA․ The year you bo",
@@ -16,10 +17,17 @@
   "🎬 12/28 07:16 · $500 a month into SCHD, from age 5",
   "🧪 12/27 23:30 · 46/144 · $MU grew revenue 366% last quarter",
   "🧪 12/27 21:30 · 45/144 · $SPCX AT $1 QUADRILLION WOULD BE A",
-  "🧪 12/27 19:00 · 44/144 · Intel fell 74% from its high․",
-  "🧪 12/27 14:00 · 43/144 · The 3 financial statements on one "
+  "🧪 12/27 19:00 · 44/144 · Intel fell 74% from its high․"
  ],
  "items": {
+  "🎬 12/30 17:00 · Bezos in July 1999, saying there w": {
+   "id": "cele_bezos_1999",
+   "at": "2026-12-30T17:00+09:00",
+   "text": "Bezos in July 1999, saying there were no guarantees Amazon would last\n\n$10,000 in $AMZN that day fell to about $950 by September 2001. If you somehow held on, it's about $870,000 now. S&P, about $53,100\n\nI would have sold at $5,000",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/cele_bezos_1999_0.mp4"
+   ]
+  },
   "🧪 12/30 12:01 · 55/113 · Year by year: big tech․": {
    "id": "xt55",
    "at": "2026-12-30T12:01+09:00",
@@ -148,14 +156,6 @@
    "text": "Intel fell 74% from its high.\nIt got back to its old high 75 months after setting it.\n\nthat's a brutal wait just to get back to even",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt44_0.jpg"
-   ]
-  },
-  "🧪 12/27 14:00 · 43/144 · The 3 financial statements on one ": {
-   "id": "xt43",
-   "at": "2026-12-27T14:00+09:00",
-   "text": "The 3 financial statements on one page.\n\ncash flow box is honestly the part that matters most",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt43_0.jpg"
    ]
   }
  }
