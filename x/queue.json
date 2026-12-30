@@ -1,5 +1,6 @@
 {
  "order": [
+  "🎬 12/31 07:16 · $500 a month into VOO, from age 50",
   "🧪 12/30 23:32 · 57/113 · Sure, Broadcom's confident․ The ma",
   "🧪 12/30 21:32 · 56/113 · BROADCOM IS LENDING ORACLE UP TO $",
   "🎬 12/30 17:00 · Bezos in July 1999, saying there w",
@@ -15,10 +16,17 @@
   "🧪 12/28 21:30 · 49/105 · How to lose money in a bull market",
   "🧪 12/28 17:02 · 인용 · most free cash flow of the bunch a",
   "🧪 12/28 10:03 · 48/151 · $NVDA lost more market value in 20",
-  "🧪 12/28 07:55 · 47/151 · IF YOU COULD ONLY HOLD ONE UNTIL 2",
-  "🎬 12/28 07:16 · $500 a month into SCHD, from age 5"
+  "🧪 12/28 07:55 · 47/151 · IF YOU COULD ONLY HOLD ONE UNTIL 2"
  ],
  "items": {
+  "🎬 12/31 07:16 · $500 a month into VOO, from age 50": {
+   "id": "sv_neo_QLD_vs_QQQ_vs_TQQQ_20261231_en",
+   "at": "2026-12-31T07:16+09:00",
+   "text": "$500 a month into VOO, from age 50 to 65.\n\nPaid in: $90,000\nEnded with: $281,557\n\nThe worst year was ▼18%. That is the part you have to sit through.\n\n(Real prices Jan 2012 to Dec 2026, dividends reinvested, before tax. Ages are an example)",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_neo_QLD_vs_QQQ_vs_TQQQ_20261231_en_0.mp4"
+   ]
+  },
   "🧪 12/30 23:32 · 57/113 · Sure, Broadcom's confident․ The ma": {
    "id": "xt57",
    "at": "2026-12-30T23:32+09:00",
@@ -141,14 +149,6 @@
    "text": "IF YOU COULD ONLY HOLD ONE UNTIL 2030, $TSLA OR $SPCX?\n\n$TSLA is down 12.5% this year.\n$SPCX is up 15% from its IPO price.\n\nSame boss, two very different bets.\n\nPick one and tell me why. \"Both\" doesn't count.",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt47_0.jpg"
-   ]
-  },
-  "🎬 12/28 07:16 · $500 a month into SCHD, from age 5": {
-   "id": "sv_neo_QQQ_vs_SCHD_20261228_en",
-   "at": "2026-12-28T07:16+09:00",
-   "text": "$500 a month into SCHD, from age 50 to 64.\n\nPaid in: $84,500\nEnded with: $222,822\n\n(Real prices Dec 2012 to Dec 2026, dividends reinvested, before tax. Ages are an example)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_neo_QQQ_vs_SCHD_20261228_en_0.mp4"
    ]
   }
  }
