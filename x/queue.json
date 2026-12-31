@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/31 12:00 · 59/117 · 15 economic reports on one page, a",
   "🧪 12/31 07:57 · 58/117 · Picked a day $SPY fell 0․9% to do ",
   "🎬 12/31 07:16 · $500 a month into VOO, from age 50",
   "🧪 12/30 23:32 · 57/113 · Sure, Broadcom's confident․ The ma",
@@ -15,10 +16,17 @@
   "🧪 12/29 12:00 · 51/109 · 18 popular ETFs on one page, and w",
   "🧪 12/29 07:57 · 50/109 · Meanwhile $SPY never heard the the",
   "🧪 12/28 21:30 · 49/105 · How to lose money in a bull market",
-  "🧪 12/28 17:02 · 인용 · most free cash flow of the bunch a",
-  "🧪 12/28 10:03 · 48/151 · $NVDA lost more market value in 20"
+  "🧪 12/28 17:02 · 인용 · most free cash flow of the bunch a"
  ],
  "items": {
+  "🧪 12/31 12:00 · 59/117 · 15 economic reports on one page, a": {
+   "id": "xt59",
+   "at": "2026-12-31T12:00+09:00",
+   "text": "15 economic reports on one page, and what each one measures.\n\nnever realized there were this many separate reports to keep track of",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt59_0.jpg"
+   ]
+  },
   "🧪 12/31 07:57 · 58/117 · Picked a day $SPY fell 0․9% to do ": {
    "id": "xt58",
    "at": "2026-12-31T07:57+09:00",
@@ -141,14 +149,6 @@
    "text": "most free cash flow of the bunch and the stock still lost money\n\n$10,000 in $NVDA a year ago is about $7,520 now. Broadcom made it $11,375. $MU, $26,517\n\nand Nvidia's sitting over 40% under its October high\n\nhttps://x.com/Beth_Kindig/status/2137236242420932696",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xq1228a_0.jpg"
-   ]
-  },
-  "🧪 12/28 10:03 · 48/151 · $NVDA lost more market value in 20": {
-   "id": "xt48",
-   "at": "2026-12-28T10:03+09:00",
-   "text": "$NVDA lost more market value in 2026 than $AAPL, the year's biggest dollar gainer, managed to add.\n\nAbout $1.2 trillion gone through Wednesday. At the low it was nearly $3 trillion off its October record.\n\napple had a great year and still couldn't fill that hole",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt48_0.jpg"
    ]
   }
  }
