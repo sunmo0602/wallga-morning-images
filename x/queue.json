@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 12/31 21:30 · 60/117 · Last trading day of 2026․ Describe",
   "🎬 12/31 17:00 · Elon laughing at BYD in 2011",
   "🧪 12/31 12:00 · 59/117 · 15 economic reports on one page, a",
   "🧪 12/31 07:57 · 58/117 · Picked a day $SPY fell 0․9% to do ",
@@ -15,11 +16,17 @@
   "🧪 12/29 21:32 · 52/109 · MICHAEL BURRY HAS BET AGAINST BOTH",
   "🎬 12/29 17:00 · Steve Ballmer on the first iPhone:",
   "🧪 12/29 12:00 · 51/109 · 18 popular ETFs on one page, and w",
-  "🧪 12/29 07:57 · 50/109 · Meanwhile $SPY never heard the the",
-  "🧪 12/28 21:30 · 49/105 · How to lose money in a bull market",
-  "🧪 12/28 17:02 · 인용 · most free cash flow of the bunch a"
+  "🧪 12/29 07:57 · 50/109 · Meanwhile $SPY never heard the the"
  ],
  "items": {
+  "🧪 12/31 21:30 · 60/117 · Last trading day of 2026․ Describe": {
+   "id": "xt60",
+   "at": "2026-12-31T21:30+09:00",
+   "text": "Last trading day of 2026. Describe your year in one emoji.",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt60_0.jpg"
+   ]
+  },
   "🎬 12/31 17:00 · Elon laughing at BYD in 2011": {
    "id": "cele_musk_byd",
    "at": "2026-12-31T17:00+09:00",
@@ -144,20 +151,6 @@
    "text": "Meanwhile $SPY never heard the thesis and is up 8.3% this year. $GLD down 17%\nhttps://x.com/StockSavvyShay/status/2137667682673758475",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt50_0.jpg"
-   ]
-  },
-  "🧪 12/28 21:30 · 49/105 · How to lose money in a bull market": {
-   "id": "xt49",
-   "at": "2026-12-28T21:30+09:00",
-   "text": "How to lose money in a bull market in 3 simple steps:\n\nBuy the stock everyone is posting about.\nCheck it 40 times a day.\nSell it the week before it comes back.\n\nIt's that simple.",
-   "media": []
-  },
-  "🧪 12/28 17:02 · 인용 · most free cash flow of the bunch a": {
-   "id": "xq1228a",
-   "at": "2026-12-28T17:02+09:00",
-   "text": "most free cash flow of the bunch and the stock still lost money\n\n$10,000 in $NVDA a year ago is about $7,520 now. Broadcom made it $11,375. $MU, $26,517\n\nand Nvidia's sitting over 40% under its October high\n\nhttps://x.com/Beth_Kindig/status/2137236242420932696",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xq1228a_0.jpg"
    ]
   }
  }
