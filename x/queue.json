@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 01/01 12:01 · 63/121 · Year by year: chips․",
   "🧪 01/01 07:58 · 62/121 · The famous names didn't lag the ET",
   "🎬 01/01 07:16 · $10,000 in Apple․ The year you bou",
   "🧪 12/31 23:32 · 61/117 · 1,000 points between the top call ",
@@ -17,10 +18,17 @@
   "🧪 12/30 07:57 · 54/113 · This death cross showed up with $S",
   "🧪 12/29 23:31 · 53/109 · Double digits, sure․ Still the sma",
   "🧪 12/29 21:32 · 52/109 · MICHAEL BURRY HAS BET AGAINST BOTH",
-  "🎬 12/29 17:00 · Steve Ballmer on the first iPhone:",
-  "🧪 12/29 12:00 · 51/109 · 18 popular ETFs on one page, and w"
+  "🎬 12/29 17:00 · Steve Ballmer on the first iPhone:"
  ],
  "items": {
+  "🧪 01/01 12:01 · 63/121 · Year by year: chips․": {
+   "id": "xt63",
+   "at": "2027-01-01T12:01+09:00",
+   "text": "Year by year: chips.\nThe biggest year on this page is MU in 2025, ▲239%.\n\nmicron having that kind of year still feels made up",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt63_0.jpg"
+   ]
+  },
   "🧪 01/01 07:58 · 62/121 · The famous names didn't lag the ET": {
    "id": "xt62",
    "at": "2027-01-01T07:58+09:00",
@@ -159,14 +167,6 @@
    "text": "Steve Ballmer on the first iPhone: $500, no keyboard, not a very good email machine\n\n$10,000 in $AAPL that day is about $1,019,000 now. In $MSFT, about $150,000\n\nThe funny part is Microsoft did great too",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/cele_ballmer_iphone_0.mp4"
-   ]
-  },
-  "🧪 12/29 12:00 · 51/109 · 18 popular ETFs on one page, and w": {
-   "id": "xt51",
-   "at": "2026-12-29T12:00+09:00",
-   "text": "18 popular ETFs on one page, and what each one holds.\n\nnice to finally see what's actually inside each one",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt51_0.jpg"
    ]
   }
  }
