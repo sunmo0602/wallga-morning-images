@@ -1,5 +1,6 @@
 {
  "order": [
+  "🧪 01/02 21:32 · 68/96 · $OXY is 52% under its 2011 record ",
   "🧪 01/02 07:57 · 66/125 · Four red months in a row and $SPY ",
   "🎬 01/02 07:15 · $300 a month into Costco, from age",
   "🧪 01/01 23:32 · 65/121 · Cheapest ever, and still the worst",
@@ -13,14 +14,17 @@
   "🧪 12/31 12:00 · 59/117 · 15 economic reports on one page, a",
   "🧪 12/31 07:57 · 58/117 · Picked a day $SPY fell 0․9% to do ",
   "🎬 12/31 07:16 · $500 a month into VOO, from age 50",
-  "🧪 12/30 23:32 · 57/113 · Sure, Broadcom's confident․ The ma",
-  "🧪 12/30 21:32 · 56/113 · BROADCOM IS LENDING ORACLE UP TO $",
-  "🎬 12/30 17:00 · Bezos in July 1999, saying there w",
-  "🧪 12/30 12:01 · 55/113 · Year by year: big tech․",
-  "🎬 12/30 09:07 · $10,000 in each, 10 years ago",
-  "🎬 12/30 09:00 · $10,000 in NVIDIA․ The year you bo"
+  "🧪 12/30 23:32 · 57/113 · Sure, Broadcom's confident․ The ma"
  ],
  "items": {
+  "🧪 01/02 21:32 · 68/96 · $OXY is 52% under its 2011 record ": {
+   "id": "xt68",
+   "at": "2027-01-02T21:32+09:00",
+   "text": "$OXY is 52% under its 2011 record and has sat past the halfway mark since 2019\n\nThe two earlier times split hard. After 2008 it made a new record in 2.2 years. After 1990 it took 13.2\n\nThis one already went 92% down at the worst, way past 1990's 63%, so 1990 looks like the closer match to me",
+   "media": [
+    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt68_0.jpg"
+   ]
+  },
   "🧪 01/02 07:57 · 66/125 · Four red months in a row and $SPY ": {
    "id": "xt66",
    "at": "2027-01-02T07:57+09:00",
@@ -127,46 +131,6 @@
    "text": "Sure, Broadcom's confident. The market's a lot less sure about Oracle\n\nPut $10,000 in $ORCL a year ago and it's $5,899 now. Same in $AVGO, $11,391. QQQ, $10,867\n\nAnd Oracle's still 53.6% under its June 1 high\nhttps://x.com/StockSavvyShay/status/2138255280248848522",
    "media": [
     "https://sunmo0602.github.io/wallga-morning-images/x/media/xt57_0.jpg"
-   ]
-  },
-  "🧪 12/30 21:32 · 56/113 · BROADCOM IS LENDING ORACLE UP TO $": {
-   "id": "xt56",
-   "at": "2026-12-30T21:32+09:00",
-   "text": "BROADCOM IS LENDING ORACLE UP TO $15.7 BILLION SO ORACLE CAN BUY CHIPS BROADCOM HELPED DESIGN.\n\nHere's the setup. Oracle buys OpenAI's custom Jalapeno chips, built with Broadcom, and leases them to OpenAI. Broadcom fronts the money at a fixed 5.5%. Oracle can draw on it until March 2029. As of Nov 30, nothing had been drawn.\n\nMost people will see the word circular and stop reading. The seller pays the buyer to buy. Hard to make that sound healthy.\n\nWhat I think gets missed is who this is aimed at. The stated goal is making OpenAI less dependent on NVIDIA GPUs. So $AVGO is using its balance sheet to buy a seat at a table NVIDIA has owned. And it keeps a first-priority lien on the chips, so if Oracle defaults, Broadcom takes the hardware back.\n\nThe best case against me: that lien is only worth something if somebody still wants those chips. If AI demand cools, a pile of repossessed custom chips built for OpenAI isn't much of a safety net. And the borrower is $ORCL, which closed Tuesday at $115.26, down 40.9% this year. Fully drawn, 5.5% on $15.7B is about $863 million a year in interest.\n\nWhere I land: not a red flag yet, since the line is untouched. But I'd want to know who really pays for these chips in the end, because right now the answer looks like OpenAI, over time, through Oracle, with Broadcom's money.",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt56_0.jpg"
-   ]
-  },
-  "🎬 12/30 17:00 · Bezos in July 1999, saying there w": {
-   "id": "cele_bezos_1999",
-   "at": "2026-12-30T17:00+09:00",
-   "text": "Bezos in July 1999, saying there were no guarantees Amazon would last\n\n$10,000 in $AMZN that day fell to about $950 by September 2001. If you somehow held on, it's about $870,000 now. S&P, about $53,100\n\nI would have sold at $5,000",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/cele_bezos_1999_0.mp4"
-   ]
-  },
-  "🧪 12/30 12:01 · 55/113 · Year by year: big tech․": {
-   "id": "xt55",
-   "at": "2026-12-30T12:01+09:00",
-   "text": "Year by year: big tech.\nThe biggest year on this page is TSLA in 2020, ▲743%.\n\ntesla had one of those years people still bring up",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/xt55_0.jpg"
-   ]
-  },
-  "🎬 12/30 09:07 · $10,000 in each, 10 years ago": {
-   "id": "sv_graph_voo_qqq_schd_20261230_en",
-   "at": "2026-12-30T09:07+09:00",
-   "text": "$10,000 in each, 10 years ago\n\nQQQ: $60,240\nVOO: $38,562\nSCHD: $33,556\n\nQQQ won easily. It also dropped 35% in 2022 while SCHD lost about half that, so I'm not sure I'd have held it",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_graph_voo_qqq_schd_20261230_en_0.mp4"
-   ]
-  },
-  "🎬 12/30 09:00 · $10,000 in NVIDIA․ The year you bo": {
-   "id": "sv_subway_NVDA_20261230_en",
-   "at": "2026-12-30T09:00+09:00",
-   "text": "$10,000 in NVIDIA. The year you bought changed everything.\n\n2016: $1.78M\n2021: $107,567\n2026: $7,448\n\nOnly 1 of 11 starting years is down.\n\n(Bought first trading day of the year, dividends reinvested, before tax. As of Dec 29, 2026)",
-   "media": [
-    "https://sunmo0602.github.io/wallga-morning-images/x/media/sv_subway_NVDA_20261230_en_0.mp4"
    ]
   }
  }
